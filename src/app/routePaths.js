@@ -1,4 +1,7 @@
+import { referenceProductPaths } from "./referenceProductPaths.js";
+
 export const routePaths = new Set([
+  ...referenceProductPaths,
   "/",
   "/products",
   "/solutions",

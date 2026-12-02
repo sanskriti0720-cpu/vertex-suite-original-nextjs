@@ -1,0 +1,82 @@
+{
+  "agentic-ai-suite": {
+    "title": "WhatsApp AI Agent & Automation | Vertex Suite",
+    "description": "Automate customer enquiries, sales conversations and follow-ups with an AI agent on WhatsApp. Connect automated journeys with your support team."
+  },
+  "click-to-whatsapp-ads": {
+    "title": "Click-to-WhatsApp Ads Manager | Vertex Suite",
+    "description": "Run campaigns that open WhatsApp conversations from Meta ads. Capture enquiries, qualify leads and manage customer follow-ups."
+  },
+  "email-api": {
+    "title": "Transactional & AMP Email API | Vertex Suite",
+    "description": "Connect transactional email, automated email journeys and interactive AMP email with your customer engagement workflows."
+  },
+  "facebook-messenger": {
+    "title": "Facebook Messenger Automation | Vertex Suite",
+    "description": "Manage Messenger enquiries, automated replies and lead capture. Connect customer conversations with your business support workflows."
+  },
+  "index": {
+    "title": "Messaging, WhatsApp & AI Products | Vertex Suite",
+    "description": "Explore WhatsApp Business API, chatbots, payments, broadcasts, RCS, Instagram automation, voice IVR and messaging APIs for customer engagement."
+  },
+  "instagram-dm-automation": {
+    "title": "Instagram DM Automation & Chatbots | Vertex Suite",
+    "description": "Turn Instagram comments, stories and reels into direct conversations. Automate replies, share product information and capture leads."
+  },
+  "messaging-api": {
+    "title": "Omnichannel Messaging REST API | Vertex Suite",
+    "description": "Integrate WhatsApp, SMS, RCS, email and Instagram messaging into business applications with a unified API and delivery workflows."
+  },
+  "rcs-business-messaging": {
+    "title": "RCS Business Messaging Platform | Vertex Suite",
+    "description": "Engage customers with branded RCS messages, rich media, carousels and interactive buttons inside supported messaging apps."
+  },
+  "sms-otp-api": {
+    "title": "Enterprise SMS Gateway & OTP API | Vertex Suite",
+    "description": "Integrate SMS alerts, transactional messages and one-time passwords into your business systems with delivery tracking and DLT support."
+  },
+  "telegram-bot": {
+    "title": "Telegram Bots & Mini Apps | Vertex Suite",
+    "description": "Automate Telegram conversations, channel updates and customer interactions with bots and mini apps for business workflows."
+  },
+  "verification-api": {
+    "title": "OTP & Customer Verification API | Vertex Suite",
+    "description": "Integrate customer verification and one-time passwords across supported WhatsApp, SMS, voice and email channels with fallback workflows."
+  },
+  "voice-api": {
+    "title": "Voice API for IVR & Outbound Calling | Vertex Suite",
+    "description": "Integrate outbound calls, IVR, call masking and recordings into business applications using programmable voice APIs."
+  },
+  "voice-ivr": {
+    "title": "Cloud IVR & AI Voice Calling | Vertex Suite",
+    "description": "Manage customer calls with cloud IVR, call routing, voice bots and call tracking. Connect phone conversations with business workflows."
+  },
+  "whatsapp-broadcast": {
+    "title": "WhatsApp Broadcast & Campaign Platform | Vertex Suite",
+    "description": "Send approved WhatsApp campaigns to opted-in audiences. Segment contacts, share rich messages and monitor campaign delivery."
+  },
+  "whatsapp-business-api": {
+    "title": "WhatsApp Business API Platform in India | Vertex Suite",
+    "description": "Connect your business to the official WhatsApp Business API. Manage team conversations, approved message templates, campaigns and automated workflows."
+  },
+  "whatsapp-button": {
+    "title": "WhatsApp Button for Websites & QR Codes | Vertex Suite",
+    "description": "Add WhatsApp chat buttons, links and QR codes to customer touchpoints. Help website visitors start a conversation with your business."
+  },
+  "whatsapp-chatbot": {
+    "title": "WhatsApp AI Chatbot & Automation | Vertex Suite",
+    "description": "Build automated WhatsApp conversations for customer support, enquiries and lead capture. Transfer conversations to human agents when needed."
+  },
+  "whatsapp-forms": {
+    "title": "WhatsApp Forms & Flows for Businesses | Vertex Suite",
+    "description": "Collect customer information with interactive WhatsApp Flows. Connect form submissions to lead capture, bookings and business workflows."
+  },
+  "whatsapp-marketing": {
+    "title": "WhatsApp Marketing & Campaign Automation | Vertex Suite",
+    "description": "Engage opted-in customers with WhatsApp marketing campaigns, follow-up journeys, cart reminders and customer segmentation."
+  },
+  "whatsapp-payment": {
+    "title": "WhatsApp Pay & In-Chat Payments | Vertex Suite",
+    "description": "Help customers complete orders and payments through WhatsApp using payment links and supported checkout options. Track payment status in your workflow."
+  }
+}

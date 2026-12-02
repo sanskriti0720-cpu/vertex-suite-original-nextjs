@@ -1,0 +1,83 @@
+/* Desktop-only CTA refinement. Keep the approved mobile layout and original animated robot. */
+@media (min-width: 821px) {
+  .vs-footer-hero-section .vs-footer-hero-shell {
+    width: min(calc(100% - 64px), 1240px);
+    padding: 32px 0 4px;
+  }
+  .vs-footer-hero-section .vs-footer-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(12px, 2vw, 32px);
+    min-height: 320px;
+    border-radius: 24px;
+    background: linear-gradient(110deg, #fff 0%, #f7fbff 48%, #e8f5ff 100%);
+    border: 1px solid #cce5f8;
+    box-shadow: 0 16px 40px #1a6eb914;
+  }
+  .vs-footer-hero-section .vs-footer-hero-copy {
+    min-width: 0;
+    padding: clamp(28px, 4vw, 56px) 0 clamp(28px, 4vw, 56px) clamp(28px, 4vw, 56px);
+  }
+  .vs-footer-hero-section .vs-footer-hero-copy h2 {
+    font-size: clamp(1.8rem, 2.8vw, 2.65rem) !important;
+    line-height: 1.16 !important;
+    text-wrap: balance;
+    max-width: 580px;
+  }
+  .vs-footer-hero-section .vs-footer-hero-copy h2 span {
+    background: none;
+    color: #1a6eb9;
+    -webkit-text-fill-color: #1a6eb9;
+  }
+  .vs-footer-hero-section .vs-footer-hero-copy p {
+    white-space: normal;
+    max-width: 500px;
+    font-size: clamp(.9rem, 1.2vw, 1.03rem) !important;
+    line-height: 1.65 !important;
+    margin: 16px 0 24px !important;
+  }
+  .vs-footer-hero-section .vs-footer-actions {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+  }
+  .vs-footer-hero-section .vs-footer-btn {
+    min-width: 0;
+    max-width: 100%;
+    padding: 0 18px;
+    height: 48px;
+    gap: 8px;
+    font-size: .9rem;
+    white-space: normal;
+    text-align: center;
+  }
+  .vs-footer-hero-section .vs-footer-hero-video {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-width: 0;
+    padding: 18px 20px 18px 0;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .vs-footer-hero-section .vs-footer-hero-video::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 10% 5% 10% 0;
+    background: radial-gradient(ellipse at center, #44bbff35, #44bbff12 48%, transparent 72%);
+    pointer-events: none;
+  }
+  .vs-footer-hero-section .vs-footer-hero-video img {
+    width: 100%;
+    max-width: 510px;
+    height: auto;
+    aspect-ratio: 360 / 202;
+    object-fit: contain;
+    mix-blend-mode: normal;
+    filter: none;
+  }
+}
