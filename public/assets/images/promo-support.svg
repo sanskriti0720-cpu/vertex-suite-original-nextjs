@@ -1,0 +1,58 @@
+<svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="agentShirt" x1="76" y1="150" x2="168" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10b957"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="bubbleFill" x1="150" y1="34" x2="212" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10b957"/>
+      <stop offset="1" stop-color="#0a9a4a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- soft backdrop -->
+  <circle cx="118" cy="126" r="90" fill="#D8F5E4"/>
+  <circle cx="118" cy="126" r="90" stroke="#10b957" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round"/>
+
+  <!-- accents -->
+  <circle cx="34" cy="92" r="6" fill="#10b957" fill-opacity="0.35"/>
+  <circle cx="52" cy="186" r="5" fill="#047857" fill-opacity="0.3"/>
+  <circle cx="206" cy="150" r="7" fill="#10b957" fill-opacity="0.25"/>
+
+  <!-- ground shadow -->
+  <ellipse cx="118" cy="212" rx="56" ry="9" fill="#047857" fill-opacity="0.14"/>
+
+  <!-- shoulders / shirt -->
+  <path d="M62 214c0-32 25-52 56-52s56 20 56 52H62z" fill="url(#agentShirt)"/>
+  <path d="M100 168l18 16 18-16c-5.5-3.8-11.7-6-18-6s-12.5 2.2-18 6z" fill="#ffffff"/>
+
+  <!-- neck + head -->
+  <rect x="106" y="138" width="24" height="22" rx="10" fill="#e8b48d"/>
+  <circle cx="118" cy="112" r="34" fill="#f2c49d"/>
+
+  <!-- hair -->
+  <path d="M84 108c0-22 15-36 34-36s34 14 34 36c0-8-4-12-8-14-2 5-6 8-12 8-12 0-18-6-20-12-6 2-12 8-12 18h-16z" fill="#071B4D"/>
+
+  <!-- face -->
+  <circle cx="106" cy="112" r="3.4" fill="#071B4D"/>
+  <circle cx="130" cy="112" r="3.4" fill="#071B4D"/>
+  <path d="M110 126c4.5 4.5 11.5 4.5 16 0" stroke="#071B4D" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- headset -->
+  <path d="M84 108c0-20 15-35 34-35s34 15 34 35" stroke="#071B4D" stroke-width="7" stroke-linecap="round"/>
+  <rect x="78" y="102" width="12" height="24" rx="6" fill="#10b957"/>
+  <rect x="146" y="102" width="12" height="24" rx="6" fill="#10b957"/>
+  <path d="M152 126c0 14-12 22-24 22" stroke="#10b957" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="126" cy="148" r="5.5" fill="#10b957"/>
+
+  <!-- chat bubble: reply -->
+  <path d="M150 40h44c8 0 14 6 14 14v18c0 8-6 14-14 14h-24l-12 11v-11h-8c-8 0-14-6-14-14V54c0-8 6-14 14-14z" fill="url(#bubbleFill)"/>
+  <circle cx="164" cy="63" r="4" fill="#ffffff"/>
+  <circle cx="179" cy="63" r="4" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="194" cy="63" r="4" fill="#ffffff" fill-opacity="0.5"/>
+
+  <!-- small incoming bubble -->
+  <path d="M40 46h30c6 0 10 4 10 10v10c0 6-4 10-10 10h-16l-9 8v-8h-5c-6 0-10-4-10-10V56c0-6 4-10 10-10z" fill="#ffffff"/>
+  <rect x="40" y="56" width="30" height="4" rx="2" fill="#10b957" fill-opacity="0.6"/>
+  <rect x="40" y="64" width="20" height="4" rx="2" fill="#071B4D" fill-opacity="0.25"/>
+</svg>

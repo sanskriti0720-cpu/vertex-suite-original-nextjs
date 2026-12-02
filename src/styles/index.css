@@ -1,0 +1,399 @@
+@import "tailwindcss";
+
+@import "./variables.css";
+@import "./base.css";
+@import "./typography.css";
+@import "./buttons.css";
+@import "./animations.css";
+@import "./cards.css";
+@import "./responsive.css";
+@import "./responsive-global.css";
+@import "./stats.css";
+
+.dancing-script-regular {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+#instagram-hero-v3 .ig-insta-text {
+    font-family: "Grand Hotel", "Pacifico", cursive !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    font-size: 1.18em !important;
+    letter-spacing: 0.01em !important;
+    word-spacing: 0.02em !important;
+    padding-right: 0 !important;
+    margin-right: 0.1em !important;
+    color: transparent !important;
+    background: linear-gradient(90deg, #a12bd8 0%, #ef3c80 52%, #ff792f 100%) !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+@keyframes grow-line {
+    0% {
+        width: 0%;
+    }
+
+    100% {
+        width: 100%;
+    }
+}
+
+.animate-grow-line {
+    animation: grow-line 2s linear infinite;
+}
+
+@keyframes spin-orbit {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin-orbit {
+    animation: spin-orbit 18s linear infinite;
+    transform-origin: 225px 195px;
+}
+
+@keyframes dash-pulse-flow {
+    to {
+        stroke-dashoffset: -12;
+    }
+}
+
+.animate-dash-pulse {
+    stroke-dasharray: 3 5;
+    animation: dash-pulse-flow 1.1s linear infinite;
+}
+
+@keyframes wabAvatarFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.whatsapp-business-api-page {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-business-api-page :where(h1, h2, h3, h4, h5, h6) {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-business-api-page :where(h1, h2) {
+    font-size: clamp(2.4rem, 4.5vw, 4rem);
+    line-height: 1.1;
+}
+
+.whatsapp-business-api-page .wbapi-hero-visual-static [style*="opacity"],
+.whatsapp-business-api-page .wbapi-hero-visual-static [style*="transform"] {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* Laptop: the 4-step system flow diagram is a fixed-width wide row built for
+   desktop. At laptop widths it overflows its container and gets clipped, so
+   scale the whole diagram down as a unit to fit without cropping. */
+@media (min-width: 992px) and (max-width: 1439px) {
+    .whatsapp-business-api-page .wbapi-flow-diagram {
+        transform: scale(0.58);
+        transform-origin: top center;
+    }
+}
+
+/* Laptop: the templates grid switches to 4 columns at the lg breakpoint
+   (1024px), but 992-1023px still falls in the 2-column md range and the
+   tall portrait cards left a large gap and got clipped. Force 4 columns
+   and shrink the cards a touch across the whole laptop band so they fit
+   without cropping. */
+@media (min-width: 992px) and (max-width: 1439px) {
+    .whatsapp-business-api-page .wbapi-templates-section .group\/cards {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.5rem;
+    }
+}
+
+/* The template cards reveal-animate into place on scroll. Each card is a
+   direct grid item, so while its transform is still mid-flight it can sit
+   outside its own column track and read as a gap between cards until the
+   animation settles. Grid layout should always reflect the settled state. */
+.whatsapp-business-api-page .wbapi-templates-section .group\/cards {
+    grid-auto-rows: 1fr;
+}
+
+.whatsapp-chatbot-page,
+.whatsapp-chatbot-page :where(h1, h2, h3, h4, h5, h6, p, span, button, a, li) {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-chatbot-page :where(h1, h2, h3, h4, h5, h6) {
+    line-height: 1.1;
+    letter-spacing: 0;
+}
+
+.whatsapp-chatbot-page :where(p, span, button, a, li) {
+    letter-spacing: 0;
+}
+
+.whatsapp-button-page {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-button-page :where(h1, h2, h3, h4, h5, h6) {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-button-page .wbutton-hero-stats {
+    display: grid;
+    width: min(100%, 640px);
+    max-width: 640px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 8px;
+    margin-left: 0;
+}
+
+.whatsapp-button-page .wbutton-hero-stat-card {
+    display: flex;
+    min-height: 96px;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    background: #fff;
+    padding: 12px 12px 12px 28px;
+    text-align: left;
+}
+
+.whatsapp-button-page .wbutton-hero-stat-value {
+    color: #059669;
+    font-size: 2.15rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.whatsapp-button-page .wbutton-hero-stat-label {
+    min-height: 2.1em;
+    color: #5B667A;
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.whatsapp-button-page .wbutton-hero-visual-static [style*="opacity"],
+.whatsapp-button-page .wbutton-hero-visual-static [style*="transform"] {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+@media (min-width: 1280px) {
+    .whatsapp-button-page .wbutton-hero-stat-label {
+        font-size: 1.26rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .whatsapp-button-page .wbutton-hero-stats {
+        gap: 8px;
+    }
+
+    .whatsapp-button-page .wbutton-hero-stat-card {
+        align-items: center;
+        padding-right: 8px;
+        padding-left: 8px;
+    }
+
+    .whatsapp-button-page .wbutton-hero-stat-label {
+        font-size: 1.04rem;
+        text-align: center;
+    }
+}
+
+.whatsapp-marketing-page {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-marketing-page :where(h1, h2, h3, h4, h5, h6) {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-marketing-page .wm-hero-stats {
+    display: grid;
+    width: min(100%, 640px);
+    max-width: 640px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 24px;
+    margin-left: 0;
+}
+
+.whatsapp-marketing-page .wm-hero-stat-card {
+    display: flex;
+    min-height: 96px;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    background: #fff;
+    padding: 12px 12px 12px 28px;
+    text-align: left;
+}
+
+.whatsapp-marketing-page .wm-hero-stat-value {
+    color: #059669;
+    font-size: 2.15rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.whatsapp-marketing-page .wm-hero-stat-label {
+    min-height: 2.1em;
+    color: #5B667A;
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.whatsapp-marketing-page .wm-hero-visual-static [style*="opacity"],
+.whatsapp-marketing-page .wm-hero-visual-static [style*="transform"] {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+@media (min-width: 1280px) {
+    .whatsapp-marketing-page .wm-hero-stat-label {
+        font-size: 1.26rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .whatsapp-marketing-page .wm-hero-stats {
+        gap: 8px;
+    }
+
+    .whatsapp-marketing-page .wm-hero-stat-card {
+        align-items: center;
+        padding-right: 8px;
+        padding-left: 8px;
+    }
+
+    .whatsapp-marketing-page .wm-hero-stat-label {
+        font-size: 1.04rem;
+        text-align: center;
+    }
+}
+
+.whatsapp-broadcast-page {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-broadcast-page :where(h1, h2, h3, h4, h5, h6) {
+    font-family: "Manrope", sans-serif;
+}
+
+.rcs-page {
+    font-family: "Manrope", sans-serif;
+}
+
+.rcs-page :where(h1, h2, h3, h4, h5, h6) {
+    font-family: "Manrope", sans-serif;
+}
+
+.rcs-page :where(h1) {
+    font-size: clamp(2.4rem, 4.5vw, 4rem);
+    line-height: 1.1;
+}
+
+.whatsapp-pay-page {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-pay-page :where(h1, h2, h3, h4, h5, h6) {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-pay-page :where(h1, h2) {
+    font-size: clamp(2.4rem, 4.5vw, 4rem);
+    line-height: 1.1;
+}
+
+.contact-page {
+    font-family: "Manrope", sans-serif;
+}
+
+/* Form controls don't inherit font-family, so they are listed explicitly. */
+.contact-page :where(h1, h2, h3, h4, h5, h6, p, span, button, a, li, label, input, select, textarea, option) {
+    font-family: "Manrope", sans-serif;
+}
+
+/* The enquiry form card runs on Inter. */
+.contact-page #contact-form,
+.contact-page #contact-form :where(h1, h2, h3, h4, h5, h6, p, span, button, a, li, label, input, select, textarea, option) {
+    font-family: "Inter", sans-serif;
+}
+
+/* Keeps the form's small text crisp rather than the slightly heavy default render. */
+.contact-page #contact-form {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.contact-page .contact-form-card {
+    border: 2px solid #BDEFD0 !important;
+}
+
+.contact-page #contact-form .contact-field-control,
+.contact-page #contact-form .contact-consent-box {
+    border-color: #BDEFD0 !important;
+}
+
+.contact-page #contact-form .contact-field-error {
+    border-color: #E4736F !important;
+}
+
+.contact-page .contact-green-border {
+    border-color: #BDEFD0 !important;
+}
+
+/* Dropdowns (country, job title, product, volume) and the enquiry pills run on Noto Sans. */
+.contact-page .vs-select-menu,
+.contact-page .vs-select-menu :where(button, span, input, li),
+.contact-page .vs-enquiry-pill,
+.contact-page .vs-form-intro,
+.contact-page .contact-quick-card,
+.contact-page .contact-quick-card :where(span, a) {
+    font-family: "Noto Sans", sans-serif;
+}
+
+/* Placeholders match the dropdowns rather than the field's own font. */
+.contact-page #contact-form :where(input, textarea)::placeholder {
+    font-family: "Noto Sans", sans-serif;
+}
+
+.whatsapp-forms-page,
+.whatsapp-forms-page :where(h1, h2, h3, h4, h5, h6, p, span, button, a, li) {
+    font-family: "Manrope", sans-serif;
+}
+
+.whatsapp-forms-page :where(h1, h2, h3, h4, h5, h6) {
+    letter-spacing: 0;
+}

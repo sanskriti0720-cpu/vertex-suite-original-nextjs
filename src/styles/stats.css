@@ -1,0 +1,39 @@
+/* Platform stats row (.vs-footer-stats / .vs-stat) — shared by the Footer
+   and the Contact page. Kept in a globally-loaded stylesheet (imported from
+   index.css) instead of Footer.css so it's available before Footer mounts;
+   Contact renders its own .vs-stats-row instance earlier in the page. */
+
+.vs-footer-stats { margin-top: 34px; min-height: 94px; display: grid; grid-template-columns: repeat(4, 1fr); align-items: center; border: 1px solid rgba(16, 163, 74, 0.18); border-radius: 14px; background: rgba(236, 253, 243, .92); }
+.vs-stat { display: flex; justify-content: center; align-items: center; gap: 18px; min-height: 58px; padding: 10px 20px; border-right: 1px solid rgba(13, 130, 63, .18); }
+.vs-stat:last-child { border-right: 0; }
+.vs-stat-icon { width: 58px; height: 58px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; color: #16a34a; font-size: 1.55rem; border: 1px solid rgba(16, 163, 74, .3); background: radial-gradient(circle at 35% 25%, rgba(16, 163, 74, .16), rgba(16, 163, 74, .04)); }
+.vs-stat strong, .vs-stat small { display: block; }
+.vs-stat strong { color: #16a34a; font-size: 1.65rem; line-height: 1.1; }
+.vs-stat small { margin-top: 4px; color: #33465e; font-size: .92rem; }
+
+@media (max-width: 1180px) {
+  .vs-footer-stats { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .vs-footer-stats { grid-template-columns: 1fr; }
+  .vs-stat { justify-content: flex-start; padding-left: 28px; border-right: 0; border-bottom: 1px solid rgba(130,155,210,.2); }
+  .vs-stat:last-child { border-bottom: 0; }
+}
+
+/* Contact page variant: separate cards with gaps instead of one bordered strip. */
+.vs-footer-stats { width: min(100%, 560px); margin-inline: 0 auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; border: 0; background: transparent; }
+.vs-footer-stats .vs-stat { min-width: 0; justify-content: center; padding: 14px 16px; border: 1px solid rgba(16, 163, 74, .18); border-radius: 14px; background: rgba(236, 253, 243, .92); }
+
+@media (max-width: 640px) {
+  .vs-footer-stats { grid-template-columns: 1fr; }
+  .vs-footer-stats .vs-stat { justify-content: flex-start; padding-left: 24px; }
+}
+
+/* Contact page: all 4 stats laid out in a single horizontal row, dropping to
+   a 2x2 grid from tablet width down through mobile. */
+.vs-stats-row.vs-footer-stats { width: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+@media (max-width: 900px) {
+  .vs-stats-row.vs-footer-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

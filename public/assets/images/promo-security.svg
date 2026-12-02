@@ -1,0 +1,42 @@
+<svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shieldBody" x1="70" y1="40" x2="176" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10b957"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="shieldShine" x1="120" y1="34" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- soft backdrop -->
+  <circle cx="120" cy="118" r="92" fill="#D8F5E4"/>
+  <circle cx="120" cy="118" r="92" stroke="#10b957" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round"/>
+
+  <!-- orbiting accents -->
+  <circle cx="42" cy="72" r="7" fill="#10b957" fill-opacity="0.35"/>
+  <circle cx="204" cy="94" r="5" fill="#047857" fill-opacity="0.35"/>
+  <circle cx="188" cy="182" r="8" fill="#10b957" fill-opacity="0.25"/>
+  <circle cx="34" cy="156" r="4" fill="#071B4D" fill-opacity="0.25"/>
+
+  <!-- ground shadow -->
+  <ellipse cx="120" cy="204" rx="54" ry="9" fill="#047857" fill-opacity="0.14"/>
+
+  <!-- shield -->
+  <path d="M120 34L182 56v54c0 44-26 74-62 88-36-14-62-44-62-88V56l62-22z" fill="url(#shieldBody)"/>
+  <path d="M120 34L182 56v54c0 10-1.4 19.4-4 28H62c-2.6-8.6-4-18-4-28V56l62-22z" fill="url(#shieldShine)"/>
+  <path d="M120 46l50 18v46c0 36-21 61-50 73-29-12-50-37-50-73V64l50-18z" fill="#ffffff" fill-opacity="0.12"/>
+
+  <!-- lock plate -->
+  <rect x="92" y="104" width="56" height="46" rx="10" fill="#ffffff"/>
+  <path d="M104 104v-9c0-9 7-16 16-16s16 7 16 16v9" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <path d="M104 104v-9c0-9 7-16 16-16s16 7 16 16v9" stroke="#071B4D" stroke-opacity="0.08" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- keyhole → tick -->
+  <path d="M110 127l7.5 7.5L131 121" stroke="#10b957" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- sparkles -->
+  <path d="M196 44l2.6 7 7 2.6-7 2.6-2.6 7-2.6-7-7-2.6 7-2.6 2.6-7z" fill="#10b957"/>
+  <path d="M46 190l2 5.4 5.4 2-5.4 2-2 5.4-2-5.4-5.4-2 5.4-2 2-5.4z" fill="#047857" fill-opacity="0.7"/>
+</svg>
