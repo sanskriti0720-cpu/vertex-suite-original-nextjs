@@ -81,30 +81,3 @@
     filter: none;
   }
 }
-
-/* Footer: square grid across the whole footer, as used elsewhere on the site. */
-.vs-footer:before {
-  content: "";
-  display: block;
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: .18;
-  background-image: linear-gradient(#ffffff1f 1px, transparent 1px), linear-gradient(90deg, #ffffff1a 1px, transparent 1px);
-  background-position: 0 0;
-  background-repeat: repeat;
-  background-size: 52px 52px;
-}
-.vs-footer-shell,
-.vs-footer-main,
-.vs-footer-bottom {
-  position: relative;
-  z-index: 1;
-}
-.vs-footer-main > .vs-footer-trust,
-.vs-footer-main > .vs-footer-column {
-  align-self: stretch;
-}
-@media (max-width: 560px) {
-  .vs-footer:before { background-size: 16.6667vw 16.6667vw; }
-}

@@ -4,6 +4,7 @@ import { useRef } from "react";
 import VxHero from "./VxHero.jsx";
 import { useVxSection } from "./VxScripts.jsx";
 import { withBase } from "./vxHtml.js";
+import { sitePath } from "../../utils/sitePath.js";
 import { homeSections, homeFooter } from "./vxHomeHtml.js";
 import "./vx-home.css";
 
@@ -16,6 +17,7 @@ export default function VxHome() {
 
   return (
     <div ref={root} className="vx-reference vx-reference-home">
+      <link rel="stylesheet" href={sitePath("/assets/vx/footer-grid.css")} />
       <main id="main" tabIndex={-1} className="min-h-screen overflow-hidden bg-white text-[#071B4D]">
         <VxHero />
         <div dangerouslySetInnerHTML={sections} />

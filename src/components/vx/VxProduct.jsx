@@ -13,6 +13,7 @@ export default function VxProduct({ content, footer }) {
   const markup = `
     <link rel="stylesheet" data-vx-hero-styles href="${sitePath("/assets/vx/hero-reference.css")}">
     <link rel="stylesheet" href="${sitePath("/assets/vx/product-footer.css")}">
+    <link rel="stylesheet" href="${sitePath("/assets/vx/footer-grid.css")}">
     <div data-vx-document><div data-vx-body data-vx-product-root>
       ${productMarkup}
       ${withBase(footer)}
