@@ -4,6 +4,10 @@ import { useCallback, useRef } from "react";
 import { sitePath } from "../../utils/sitePath.js";
 import { useVxSection } from "./VxScripts.jsx";
 import { withBase } from "./vxHtml.js";
+import ShapeGridTargets from "./ShapeGridTargets.jsx";
+import { footerGridTarget, tintGridTarget } from "./shapeGridTargets.js";
+
+const gridTargets = [footerGridTarget, tintGridTarget];
 
 export default function VxProduct({ content, footer }) {
   const root = useRef(null);
@@ -14,6 +18,7 @@ export default function VxProduct({ content, footer }) {
     <link rel="stylesheet" data-vx-hero-styles href="${sitePath("/assets/vx/hero-reference.css")}">
     <link rel="stylesheet" href="${sitePath("/assets/vx/product-footer.css")}">
     <link rel="stylesheet" href="${sitePath("/assets/vx/footer-grid.css")}">
+    <link rel="stylesheet" href="${sitePath("/assets/vx/shape-grid.css")}">
     <div data-vx-document><div data-vx-body data-vx-product-root>
       ${productMarkup}
       ${withBase(footer)}
@@ -35,12 +40,15 @@ export default function VxProduct({ content, footer }) {
   useVxSection(root, "mountProduct");
 
   return (
-    <div
-      id="main"
-      tabIndex={-1}
-      ref={bindHost}
-      suppressHydrationWarning
-      dangerouslySetInnerHTML={{ __html: `<template shadowrootmode="open">${markup}</template>` }}
-    />
+    <>
+      <div
+        id="main"
+        tabIndex={-1}
+        ref={bindHost}
+        suppressHydrationWarning
+        dangerouslySetInnerHTML={{ __html: `<template shadowrootmode="open">${markup}</template>` }}
+      />
+      <ShapeGridTargets rootRef={root} targets={gridTargets} version={markup} />
+    </>
   );
 }

@@ -6,10 +6,13 @@ import { useVxSection } from "./VxScripts.jsx";
 import { withBase } from "./vxHtml.js";
 import { sitePath } from "../../utils/sitePath.js";
 import { homeSections, homeFooter } from "./vxHomeHtml.js";
+import ShapeGridTargets from "./ShapeGridTargets.jsx";
+import { footerGridTarget } from "./shapeGridTargets.js";
 import "./vx-home.css";
 
 const sections = { __html: withBase(homeSections) };
 const footer = { __html: withBase(homeFooter) };
+const gridTargets = [footerGridTarget];
 
 export default function VxHome() {
   const root = useRef(null);
@@ -23,6 +26,7 @@ export default function VxHome() {
         <div dangerouslySetInnerHTML={sections} />
       </main>
       <div dangerouslySetInnerHTML={footer} />
+      <ShapeGridTargets rootRef={root} targets={gridTargets} version={footer.__html} />
     </div>
   );
 }

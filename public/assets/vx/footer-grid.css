@@ -1,41 +1,30 @@
-/* Square grid for the blue footer area: the pre-footer CTA band plus the footer.
-   Shared by the homepage and product pages. Squares are a fixed 52px, anchored to
-   the area's top-left corner, so the grid does not reflow or shift with the window
-   width. Matches the grid used by the site's other footer (src/components/Footer). */
+/* Footer area for the homepage and product pages. The square grid is drawn by the
+   ShapeGrid canvas mounted in .vs-footer-area (see shapeGridTargets.js), so the
+   area's background is the only background painted here. Its top 205px are white,
+   the rest is the footer blue, so the grid covers the whole blue area. */
 .vs-footer-area {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: #0f5894;
+  background: linear-gradient(to bottom, #ffffff 0, #ffffff 205px, #0f5894 205px, #0f5894 100%);
 }
 
-.vs-footer-area::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.18;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
-  background-size: 52px 52px;
-  background-position: 0 0;
-  background-repeat: repeat;
+.vs-footer-area .vs-footer-hero-section,
+.vs-footer-area .vs-footer {
+  background: transparent !important;
 }
 
-/* Content sits above the grid. */
 .vs-footer-area > * {
   position: relative;
   z-index: 1;
 }
 
-/* The footer must not paint its own background over the area's grid. */
-.vs-footer-area .vs-footer {
-  background: transparent;
+/* Sections that draw their own CSS grid pause it while the ShapeGrid layer is mounted. */
+.vx-shape-grid-on::before {
+  background-image: none !important;
 }
 
-/* Turn off the older per-footer grid (vx-home.css and hero-reference.css). */
+/* The footer's older CSS grid (vx-home.css, hero-reference.css) is replaced by ShapeGrid. */
 .vs-footer-area .vs-footer::before {
-  display: none;
+  display: none !important;
 }
