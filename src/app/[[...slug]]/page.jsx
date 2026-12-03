@@ -5,7 +5,6 @@ import VxProduct from "../../components/vx/VxProduct";
 import { homeFooter } from "../../components/vx/vxHomeHtml.js";
 import ClientRoutedPage from "./ClientRoutedPage";
 import { findReferenceProduct } from "../referenceProductPaths.js";
-import { liquidEtherPresets } from "../../content/liquidEtherPresets.js";
 import { routePaths } from "../routePaths";
 
 export function generateStaticParams() {
@@ -42,14 +41,7 @@ export default async function RoutedPage({ params }) {
       path.join(process.cwd(), "src", "content", "reference-products", `${product.slug}.html`),
       "utf8"
     );
-    return (
-      <VxProduct
-        key={product.slug}
-        content={content}
-        footer={homeFooter}
-        fluid={liquidEtherPresets[product.slug]}
-      />
-    );
+    return <VxProduct key={product.slug} content={content} footer={homeFooter} />;
   }
 
   return <ClientRoutedPage pathname={pathname} />;

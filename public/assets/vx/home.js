@@ -863,7 +863,7 @@ window.VxMountHome = function mountReferenceHome(root, signal, adaptHtml) {
     d && getComputedStyle(d).zIndex === "auto" && (d.style.zIndex = "2");
   }
   mountProductFilters();
-  mountProductHeroSplash();
+  // Product hero animation disabled: no hero animation on product/ads/channel pages.
   mountInteractiveGrids();
   mountChannelRail();
   mountChannelPagination();
